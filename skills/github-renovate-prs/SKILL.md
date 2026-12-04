@@ -55,6 +55,7 @@ When the user does not specify a target repository, use this fixed preset set:
 - `flc1125/go-gitlab-webhook`
 - `flc1125/go-yuque`
 - `flc1125/go-build-tools`
+- `flc1125/youdu-bot-sdk`
 
 Do not ask for confirmation before scanning this preset set. Scanning is read-only.
 
