@@ -14,6 +14,8 @@ This document provides detailed guidance for developing, debugging, building, an
 *   **Linting**: ESLint 9 with `eslint-config-next`
 
 ## 2. Local Development
+Use Node.js 22 or later for local development and builds.
+
 After cloning the repository, follow these steps to start the development server:
 
 ```bash

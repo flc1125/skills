@@ -49,12 +49,13 @@ async function createSkillArchive(skillDir, files) {
       mtime: ARCHIVE_MTIME,
       portable: true,
       prefix: '',
-      sync: true,
+      strict: true,
     },
     files
   );
 
-  return archive.concat();
+  const bytes = await new Response(archive).arrayBuffer();
+  return Buffer.from(bytes);
 }
 
 async function listSkillFiles(directoryName) {
