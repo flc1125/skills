@@ -65,15 +65,15 @@ npm run lint
 # Run full build
 npm run build
 ```
-Once the build is successful, the homepage is prerendered and the skill detail API route is emitted for on-demand reads.
+In production, the server renders the homepage on demand. The skill detail API route also handles requests on demand.
 
-If you are building in a restricted local sandbox and hit a Turbopack process error, use:
+If Turbopack workers fail in a restricted local sandbox, run the Webpack fallback from `web/`.
 
 ```bash
-npx next build --webpack
+npm run build -- --webpack
 ```
 
-That fallback is mainly useful for constrained local environments; standard deployments can continue using `npm run build`.
+The fallback runs `prebuild` to generate the skill catalog and distribution archives before Webpack compiles the app. Standard deployments use `npm run build`.
 
 ## 6. Deployment Guide (e.g., Vercel)
 This project is deeply compatible with Vercel; an automated build solution is recommended.
