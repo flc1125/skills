@@ -32,6 +32,7 @@ Load only what the request needs:
 - For audits or final design review, read [references/review-checklist.md](references/review-checklist.md).
 - To create a machine-readable artifact, copy [assets/graph-spec.json](assets/graph-spec.json) and adapt it.
 - To validate a Graph Spec, run `python3 scripts/validate_graph_spec.py --strict path/to/graph.json`.
+- To check the validator itself, run `python3 scripts/validate_graph_spec.py --self-test`; it runs the built-in fixtures and needs no spec file.
 
 ## Choose the Work Mode
 

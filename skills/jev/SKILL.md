@@ -34,7 +34,7 @@ Ask independent questions about the same state together, including useful branch
 
 Requires Node.js 20 or newer; no npm installation is needed. Resolve `scripts/jev.mjs` relative to this skill's actual directory, not the user's working directory.
 
-Read [the runner reference](references/runner.md) as needed for input shapes, output handling, and CLI options. Assume configuration is ready and execute the task directly. Do not run `config check`, inspect configuration files or environment variables, or load configuration guidance as a routine preflight. The helper reads and validates configuration internally.
+Read [the runner reference](references/runner.md) as needed for input shapes, output handling, and CLI options. That reference also documents `node --test scripts/jev.test.mjs`, the helper's own test suite, which runs offline. Assume configuration is ready and execute the task directly. Do not run `config check`, inspect configuration files or environment variables, or load configuration guidance as a routine preflight. The helper reads and validates configuration internally.
 
 Only read [the configuration guide](references/configuration.md) when execution fails with evidence of a configuration or authentication problem, or when the user explicitly asks to configure Jev. Diagnose the specific error before suggesting setup changes; request-format errors, network failures, and rate limits do not by themselves indicate bad configuration.
 

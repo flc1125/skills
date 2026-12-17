@@ -82,6 +82,16 @@ node <skill-dir>/scripts/jev.mjs evaluate --input request.json --timeout-ms 3000
 
 Read stdout through the available execution tool. For a large result, read the saved JSON with code and present selected records or an artifact rather than flooding tool output. The CLI handles one evaluation request at a time; batching records and combining multiple calls remain under the agent's control.
 
+## Check the helper
+
+The helper ships its own test suite, built on the Node test runner (Node 20+) and the same built-in dependencies. Run it after changing `scripts/jev.mjs` or when the helper behaves unexpectedly:
+
+```sh
+node --test <skill-dir>/scripts/jev.test.mjs
+```
+
+The suite stubs the API with a local server and a temporary config file, so it needs no key or network access. It prints one result per case and a final pass/fail summary; a nonzero exit code means a case failed. This is a separate concern from evaluating a task: `--validate-only` checks one request, while the suite checks the helper itself.
+
 ## API references
 
 Consult the live [HTTP API](https://docs.typesafe.ai/api) for contracts and [model reference](https://docs.typesafe.ai/models) for current versions, prices, context budgets, and language support. Model aliases may change; pin a version when thresholds have been evaluated against it. Request packing must account for both total tokens and state-plus-longest-question limits. Do not silently discard input to satisfy limits.
