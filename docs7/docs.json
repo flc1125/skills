@@ -1,0 +1,41 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Flc's Skills",
+  "colors": {
+    "primary": "#ff5c33",
+    "light": "#e84620",
+    "dark": "#ff8a66"
+  },
+  "logo": "/images/favicon.svg",
+  "favicon": "/images/favicon.svg",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get started",
+        "pages": [
+          "index"
+        ]
+      },
+      {
+        "group": "Documentation",
+        "pages": [
+          "design-philosophy",
+          "engineering-guide",
+          "ga-event-reference"
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/flc1125/skills"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/flc1125/skills"
+    }
+  }
+}
